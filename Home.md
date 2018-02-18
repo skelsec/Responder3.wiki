@@ -3,8 +3,8 @@ Welcome to the Responder3 wiki!
 **SUPER IMPORTANT NOTICE: THIS CODE IS PUBLIC BECAUSE THERE WERE REQUESTS TO DO SO, BUT PLEASE DO NOT USE IT FOR INTEGRATING ANYTHING IN YOUR OWN PROJECT YET BECAUSE IT'S NOT AT THAT STAGE**
 
 # What is this?
-Responder3 is a framework based on the awesome and well-known [Responder](https://github.com/lgandx/Responder) app from lgandx. Think of it as Responder on steroids running on Python3 (3.6 minimum!) and utilizing Asyncio and actual protocol implementations. 
-It includes machine-learning and blockchains and all the other hyped-up bullshit people like to hear nowadays (NOT).
+Responder3 is a framework based on the awesome and well-known [Responder](https://github.com/lgandx/Responder) app from lgandx. Think of it as Responder on steroids running on Python3 (3.6 minimum!) and utilizing Asyncio and actual protocol implementations. Huge KUDOS for lgandx for the original idea and implementation!
+It includes machine-learning and blockchains and all the other hyped-up bullshit people like to hear nowadays (NOT TRUE, where is the strikeout in markdown?).
 
 # What can I use it for?
 The original concept of Responder was for harvesting credentials over the network by poisoning unprotected broadcast name resolution protocols (eg. NetBIOS-NR, LLMNR, MDNS...) and setting up a dozen of different servers (eg. HTTP, FTP, SMTP...) hoping that the victim will try to connect to one of them after the poisoned DNS resolution is taken into account by whatever application or OS the victim is running.
@@ -23,4 +23,3 @@ You decide. I mean I'm quite biased on this question.
 * Unified interface to bring up and configure servers
 * Unified logging module that is easily extensible by you! (Twitter extension and remote WebUI+DB extension is already implemented)
 * IPv6 ready on all protocols where it's applicable (wow... one must still mention this in 2018...)
-
