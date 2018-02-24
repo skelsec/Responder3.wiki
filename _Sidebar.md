@@ -3,6 +3,7 @@
 # Framework
 * [Startup](https://github.com/skelsec/Responder3/wiki/Startup)
 * [Client-connect](https://github.com/skelsec/Responder3/wiki/Client-connect)
+* [Server templates](https://github.com/skelsec/Responder3/wiki/Server-template)
 # Poisoners
 * MDNS
 # Servers
