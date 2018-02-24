@@ -9,6 +9,76 @@ If one is to create a new server implementation it can be done by creating at le
 This function will be invoked if a new client connects to the server. Put your server logic here.
 3. (optional) for keeping immutable settings, or if you are dealing with UDP, create a GlobalSession class with the name <servername>GlobalSession. No inheritance is mandatory, hence no mandatory definitions.
 
+Example:
+```
+import os
+import random
+import socket
+import struct
+import logging
+import asyncio
+import ipaddress
+import traceback
+
+from responder3.core.commons import *
+from responder3.protocols.<server> import * 
+from responder3.core.servertemplate import ResponderServer, ResponderServerSession
+
+class <server>GlobalSession():
+	def __init__(self, server_properties):
+		self.server_properties = server_properties
+		self.settings = server_properties.settings
+		self.parse_settings()
+
+	def parse_settings(self):
+		#default values
+		self.default_value = 1
+		
+		if self.settings is None:
+			return
+		
+		else:
+			if 'default_value' in self.settings:
+				self.default_value = self.settings['default_value']
+
+class <server>Session(ResponderServerSession):
+	pass
+
+class <server>(ResponderServer):
+	def custom_socket(server_properties):
+		sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM, socket.IPPROTO_UDP)
+		sock.setblocking(False)
+		sock.setsockopt(socket.SOL_SOCKET, 25, server_properties.bind_iface.encode())
+		sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR,1)
+		sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEPORT,1)
+		sock.setsockopt(socket.SOL_SOCKET, socket.SO_BROADCAST, 1)
+		sock.bind(('0.0.0.0', server_properties.bind_port))
+		return sock
+
+	def init(self):
+		self.parser = <server>Message #imported from protocols
+		
+	@asyncio.coroutine
+	def parse_message(self):
+		msg = yield from asyncio.wait_for(self.parser.from_streamreader(self.creader), timeout=1)
+		return msg
+
+	@asyncio.coroutine
+	def send_data(self, data, addr = None):
+		yield from asyncio.wait_for(self.cwriter.write(data, addr), timeout=1)
+		return
+
+	@asyncio.coroutine
+	def run(self):
+		try:
+			msg = yield from asyncio.wait_for(self.parse_message(), timeout=1)
+			print(repr(msg))
+
+		except Exception as e:
+			traceback.print_exc()
+			self.log('Exception! %s' % (str(e),))
+			pass
+```  
 # During runtime
 The server implementation has access to the following objects:
 * GlobalSession (optional)  
