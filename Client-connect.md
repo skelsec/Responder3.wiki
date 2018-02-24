@@ -13,7 +13,7 @@ Block diagram
        |  call static function
        v
 +------+-------+
-|accept_flient |
+|accept_client |
 |    (fnct)    |
 +-------+------+
         |
