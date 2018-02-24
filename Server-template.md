@@ -4,7 +4,7 @@ If one is to create a new server implementation it can be done by creating at le
 
 2. Define a server class with the name <servername> which inherits from responder3.core.servertemplate.ResponderServer
 * (optional) if you need a custom socket (eg. want to change socket options, or signing up to multicast addresses) define a static function called custom_socket. This function MUST return a socket.socket object.
-* define a function called "init". (NOT "__init__" !!!) This function will be called after the ResponderServer has finished initializing. Put your class variables here, if needed.
+* define a function called "init". (NOT ```__init__``` !!!) This function will be called after the ResponderServer has finished initializing. Put your class variables here, if needed.
 * define a function called run. IMPORTANT: this function MUST be an asyncio.coroutine!!!
 This function will be invoked if a new client connects to the server. Put your server logic here.
 3. (optional) for keeping immutable settings, or if you are dealing with UDP, create a GlobalSession class with the name <servername>GlobalSession. No inheritance is mandatory, hence no mandatory definitions.
