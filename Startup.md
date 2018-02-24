@@ -10,4 +10,5 @@ The startup (eg. the initialization of servers) is performed by the Responder3.p
 
 
 Block diagram
-TODO: find out how to insert ASCII block diagram here
+
+```aaaaaa
