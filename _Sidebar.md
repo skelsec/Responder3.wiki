@@ -2,6 +2,7 @@
 # [Prerequisites](https://github.com/skelsec/Responder3/wiki/Prerequisites)
 # Framework
 * [Startup](https://github.com/skelsec/Responder3/wiki/Startup)
+* [Client-connect](https://github.com/skelsec/Responder3/wiki/Client-connect)
 # Poisoners
 * MDNS
 # Servers
