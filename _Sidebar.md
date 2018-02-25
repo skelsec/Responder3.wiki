@@ -7,6 +7,7 @@
 # Poisoners
 * [DNS](https://github.com/skelsec/Responder3/wiki/DNS)
 * [NetBIOS-NS](https://github.com/skelsec/Responder3/wiki/NBTNS-(NetBIOS-NS))
+* [LLMNR](https://github.com/skelsec/Responder3/wiki/Local-Link-Multicast-Name-Resolution-(LLMNR))
 # Servers
 * GenericProxy
 # Protocols
