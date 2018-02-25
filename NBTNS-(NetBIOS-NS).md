@@ -28,11 +28,11 @@ This might be confusing at first but this was the solution to be able to keep th
 servers = 
 [
 {
-    'bind_iface': 'ens37',
+    'bind_iface': '<iface_name>',
     'handler' : 'NBTNS', 
     'bind_family': 4,
          'settings': {
-             'mode': 'spoof', #mode can be either analyse or spoof
+             'mode': 'spoof',
              'spooftable': [
                   {'github.com' : '127.0.0.2'},
                   {'.*' : '192.168.44.23'},
