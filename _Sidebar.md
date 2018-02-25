@@ -6,7 +6,7 @@
 * [Server templates](https://github.com/skelsec/Responder3/wiki/Server-template)
 # Poisoners
 * [DNS](https://github.com/skelsec/Responder3/wiki/DNS)
-* MDNS
+* [NetBIOS-NS](https://github.com/skelsec/Responder3/wiki/NBTNS-(NetBIOS-NS))
 # Servers
 * GenericProxy
 # Protocols
