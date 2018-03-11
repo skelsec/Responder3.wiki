@@ -14,8 +14,8 @@ You can easily roll a basic client for the protocol implemented. Example impleme
 You decide. I mean I'm quite biased on this question.
 
 # Main differences between Responder3 and the original Responder
-* Runs on Python3
-* Doesn't run on Python2
+* Runs on Python3 only. (Doesn't run on Python2, and never will)
+* Supports multiple platforms (main focus on Kali, Ubuntu, Windows, OSX. in this order.)
 * Asyncio coroutines for handing socket communication
 * Actual protocol parsing and basic server implementation, not just sending and matching on static blobs of binary data
 * Unified interface to bring up and configure servers
