@@ -7,3 +7,5 @@ Required additional packages (for the core):
 | Package name  | Reason| Link |
 | ------------- | ------------- | ------------- |
 | ASN1Crypto    | ASN1 parsing | [ASN1Crypto](https://github.com/wbond/asn1crypto)  |
+| oscrypto      | Platform independed crypo | [oscrypto](https://github.com/wbond/oscrypto)  |
+| certbuilder      | Building and cloning SSL certs | [certbuilder](https://github.com/wbond/certbuilder)  |
