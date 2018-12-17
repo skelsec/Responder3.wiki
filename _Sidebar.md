@@ -15,4 +15,6 @@
 * [IMAP](https://github.com/skelsec/Responder3/wiki/IMAP)
 * [KERBEROS](https://github.com/skelsec/Responder3/wiki/KERBEROS)
 * [LDAP](https://github.com/skelsec/Responder3/wiki/LDAP)
+* [MSSQL](https://github.com/skelsec/Responder3/wiki/MSSQL)
+* [MYSQL](https://github.com/skelsec/Responder3/wiki/MYSQL)
 # Protocols
