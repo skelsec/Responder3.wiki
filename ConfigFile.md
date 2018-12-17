@@ -125,3 +125,21 @@ remote_manager = {
 	'listen_port' : '9191',
 }
 ```  
+## The SSL Context
+There are many cases where you wish to wrap the server or the client in an SSL tunnel. In responder3 ALL configurations for creating an SSL context is done via the same dictionary parameters. For a full exmaple see ```examples/config_ssl.py```  
+### Parameters
+* ```protocols``` SSL protocol version as described [here](https://docs.python.org/3/library/ssl.html#ssl.SSLContext)
+* ```options``` SSL options as described [here](https://docs.python.org/3/library/ssl.html#ssl.SSLContext.options)
+* ```verify_mode``` [here](https://docs.python.org/3/library/ssl.html#ssl.SSLContext.verify_mode)
+* ```server_side``` Set it to ```False``` when running on client side, default is ```True```
+* ```check_hostname``` [here](https://docs.python.org/3/library/ssl.html#ssl.SSLContext.check_hostname)
+* ```ciphers``` [here](https://docs.python.org/3/library/ssl.html#ssl.SSLContext.set_ciphers)
+========== Fileless cert material specification =====  
+* ```certdata```
+* ```keydata```
+* ```cadata```
+========== Path-based cert material specification =====  
+* ```certfile```
+* ```keyfile```
+* ```cafile```
+
