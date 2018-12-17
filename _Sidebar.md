@@ -3,6 +3,7 @@
 * [Usage](https://github.com/skelsec/Responder3/wiki/Usage-CLI)
 * [Usage API](https://github.com/skelsec/Responder3/wiki/Usage-API)
 * [Plugins](https://github.com/skelsec/Responder3/wiki/Plugins)
+* [Config file](https://github.com/skelsec/Responder3/wiki/ConfigFile)
 * [Install](https://github.com/skelsec/Responder3/wiki/Install)
 * [Prerequisites](https://github.com/skelsec/Responder3/wiki/Prerequisites)
 # Framework
