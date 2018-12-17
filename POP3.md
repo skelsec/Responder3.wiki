@@ -1,6 +1,5 @@
 # What it does
-POP3 and POP3S implementation that sends the current time to an arbitrary value
-
+POP3 and POP3S implementation that grabs credentials of clients logging in.
 # Capabilities
 * Credential grabber
 * STARTTLS support (STLS)
