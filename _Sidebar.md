@@ -1,6 +1,6 @@
 # [Home](https://github.com/skelsec/Responder3/wiki)
 # HowTo
-* [Usage](https://github.com/skelsec/Responder3/wiki/Usage-CLI
+* [Usage](https://github.com/skelsec/Responder3/wiki/Usage-CLI)
 * [Usage API](https://github.com/skelsec/Responder3/wiki/Usage-API)
 * [Pluins](https://github.com/skelsec/Responder3/wiki/Plugins)
 * [Install](https://github.com/skelsec/Responder3/wiki/Install)
