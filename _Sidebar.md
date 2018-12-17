@@ -14,4 +14,5 @@
 * [FTP](https://github.com/skelsec/Responder3/wiki/FTP)
 * [IMAP](https://github.com/skelsec/Responder3/wiki/IMAP)
 * [KERBEROS](https://github.com/skelsec/Responder3/wiki/KERBEROS)
+* [LDAP](https://github.com/skelsec/Responder3/wiki/LDAP)
 # Protocols
