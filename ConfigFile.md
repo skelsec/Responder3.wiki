@@ -53,7 +53,75 @@ logsettings = {
 ```
 
 ## ```servers```  
+List of dictionaries where each dict specifies one server module and the startup-settings for that module.  
+Basic example:  
+```
+# this starts one FTP server on 21/TCP, but interface name 
+# and IP version needs to be specified in the command line!
+servers = [
+	{
+		'handler'    : 'FTP',
+	},
+]
+```  
+Every server module has the following optional parameters:  
+* ```bind_port```  
+A list of port/protocol touples to listen on.   
+* ```bind_iface```
+The name of the interface to listen on.
+* ```bind_family```
+Defines the IP version (4 or 6) to listen on.
+* ```bind_sslctx```
+Creates an SSL context and wraps the listening socket with it. More on this below in the ```SSL context``` section.  
+* ```settings```
+This parameter is completely server-specific, and will be passed to the server module for initialization when a client connects to it. It is used in nearly all server modules to specify modes of operation, crypto materials etc.  
+
+The following example shows the appropriate parameters to start an HTTPS server on port 8080/TCP on IPv4 on Localhost:  
+```
+servers = [
+	#Below is the config for HTTPS server on port 8080. 
+	#The certificate and key file are supplied in 'certfile' and 'keyfile'.
+	#Please use full path to file to make sure responder3 can find them
+	#
+	{
+		'handler'    : 'HTTP',
+		'bind_port'  : [(8080, 'tcp')],
+		'bind_iface' : 'lo',
+		'bind_family': 4,
+		'bind_sslctx': {
+			'protocols'  : 'PROTOCOL_SSLv23',
+			'options'    : 'OP_CIPHER_SERVER_PREFERENCE',
+			'verify_mode': 'CERT_NONE',
+			'ciphers'    : 'ALL',
+			'certfile'   : 'C:\\XXX\\responder3\\tests\\testca\\test_server.crt',
+			'keyfile'    : 'C:\\XXX\\responder3\\tests\\testca\\test_server.pem',
+				
+		},
+	}
+```
 
 # Optional parameters
-Optional parameters are used to set up the module as remote server or agent:  
-## ```remote_manager```  
+#### ```remote_manager```  
+This settings tells the core to start up as a client or a server.  
+* ```CLIENT``` mode  
+In client mode the responder3 will connect to a server specified in the ```server_url``` parameter, and constantly send all logs to the server. Also it can be remotely controlled by the server, allowing full control of the reponder3 functionalities. It takes no config parameters, but can be set to use SSL certificates for client authentication with the ```ssl_ctx``` parameter.
+Example setup:  
+```
+remote_manager = {
+	'mode' : 'CLIENT',
+	'config' : {},
+	'server_url' : 'ws://127.0.0.1:9191',	
+}
+```  
+* ```SERVER``` mode  
+Allows connections from multiple clients simultaneously, retrieves logs from clients and can execute commands remotely. The retrieved logs will be passed to the same log mechanism as the local logs, so the plugins can process them seamlessly.  
+Also it can be set up to authenticate clients via SSL certificates. (you'd need to set up your own CA)
+Example setup:  
+```
+remote_manager = {
+	'mode' : 'SERVER',
+	'config' : {},
+	'listen_ip' : '127.0.0.1',
+	'listen_port' : '9191',
+}
+```  
