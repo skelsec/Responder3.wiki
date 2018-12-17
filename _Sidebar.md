@@ -1,8 +1,8 @@
 # [Home](https://github.com/skelsec/Responder3/wiki)
 # HowTo
-# [Usage](https://github.com/skelsec/Responder3/wiki/Usage)
-# [Install](https://github.com/skelsec/Responder3/wiki/Install)
-# [Prerequisites](https://github.com/skelsec/Responder3/wiki/Prerequisites)
+* [Usage](https://github.com/skelsec/Responder3/wiki/Usage)
+* [Install](https://github.com/skelsec/Responder3/wiki/Install)
+* [Prerequisites](https://github.com/skelsec/Responder3/wiki/Prerequisites)
 # Framework
 * [Startup](https://github.com/skelsec/Responder3/wiki/Startup)
 * [Client-connect](https://github.com/skelsec/Responder3/wiki/Client-connect)
