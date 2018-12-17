@@ -134,12 +134,14 @@ There are many cases where you wish to wrap the server or the client in an SSL t
 * ```server_side``` Set it to ```False``` when running on client side, default is ```True```
 * ```check_hostname``` [here](https://docs.python.org/3/library/ssl.html#ssl.SSLContext.check_hostname)
 * ```ciphers``` [here](https://docs.python.org/3/library/ssl.html#ssl.SSLContext.set_ciphers)
+  
 ========== Fileless cert material specification =====  
-* ```certdata```
-* ```keydata```
-* ```cadata```
+* ```certdata``` Certificate in PEM format as a string
+* ```keydata``` Key in PEM format as a string
+* ```cadata``` CA Certificate(s) in PEM format as string
+  
 ========== Path-based cert material specification =====  
-* ```certfile```
-* ```keyfile```
-* ```cafile```
+* ```certfile``` Path to the certificate file
+* ```keyfile``` Path to the key file
+* ```cafile``` PAth to the CA file
 
