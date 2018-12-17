@@ -1,3 +1,6 @@
+=======================================
+OUTDATED, DO NOT USE!
+=======================================
 Startup mechanism
 The startup (eg. the initialization of servers) is performed by the Responder3.py script which does the following.
 1. Creates a shared multiprocessing.Queue object that will serve as an input pipe for the logging process.
