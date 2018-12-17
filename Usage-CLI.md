@@ -1,4 +1,9 @@
 The settings for responder3 and all the sub-modules are set via configuration files.  
+Example command that starts the servers in credential-logging mode:  
+```
+python Responder3.py -I lo -4 -p examples/config.py
+```  
+
 The CLI has three functionalities: 
 * sets the config file ```-p -c -e```
 * adds a few options for overriding some settings in the config file ```-4 -6 -I```
