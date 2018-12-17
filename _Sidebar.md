@@ -22,4 +22,8 @@
 * [RLOGIN](https://github.com/skelsec/Responder3/wiki/RLOGIN)
 * [SIP](https://github.com/skelsec/Responder3/wiki/SIP)
 * [SMTP](https://github.com/skelsec/Responder3/wiki/SMTP)
+* [SOCKS5](https://github.com/skelsec/Responder3/wiki/SOCKS5)
+* [SSH](https://github.com/skelsec/Responder3/wiki/SSH)
+* [TELNET](https://github.com/skelsec/Responder3/wiki/TELNET)
+* [VNC](https://github.com/skelsec/Responder3/wiki/VNC)
 # Protocols
