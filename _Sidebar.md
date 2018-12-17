@@ -17,4 +17,6 @@
 * [LDAP](https://github.com/skelsec/Responder3/wiki/LDAP)
 * [MSSQL](https://github.com/skelsec/Responder3/wiki/MSSQL)
 * [MYSQL](https://github.com/skelsec/Responder3/wiki/MYSQL)
+* [NTP](https://github.com/skelsec/Responder3/wiki/NTP)
+* [POP3](https://github.com/skelsec/Responder3/wiki/POP3)
 # Protocols
